@@ -61,6 +61,8 @@ public class SeverityMatchFilter
      * if and only if there is not a match between the event's severity level and property severity.
      */
     private boolean acceptOnMatch = true;
+        private boolean acceptOnMatch1 = false;
+        
 
     /**
      * Creates a new {@code SeverityMatchFilter} instance.
